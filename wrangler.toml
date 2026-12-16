@@ -1,4 +1,8 @@
-name = "master-yousef"
-main = "panel-silence-worker (4).js"
+name = "master-youse"
+main = "worker.js"
 compatibility_date = "2025-01-01"
 keep_vars = true
+
+[[kv_namespaces]]
+binding = "DB"
+id = "c7f76e71cdd044ba8c8abdf23545b8b1"
