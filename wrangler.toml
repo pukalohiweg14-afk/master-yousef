@@ -1,3 +1,4 @@
 name = "master-yousef"
-main = "panel-silence-worker (4).js"
+main = "panel-silence-worker (3).js"
 compatibility_date = "2025-01-01"
+keep_vars = true
